@@ -61,6 +61,15 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const { request } = event;
 
+  // Deja que el navegador solicite los videos directamente al servidor.
+  if (
+    request.destination === "video" ||
+    request.headers.has("range") ||
+    new URL(request.url).pathname.startsWith("/videos/promos/")
+  ) {
+    return;
+  }
+
   // No interceptar el stream de Kick ni llamadas externas: dejarlas pasar directo
   if (!request.url.startsWith(self.location.origin)) {
     return;
