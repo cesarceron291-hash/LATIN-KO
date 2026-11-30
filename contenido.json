@@ -7,53 +7,15 @@
   },
   "proxima": {
     "encabezado": "PRÓXIMA TRANSMISIÓN",
-    "descripcion": "Gala internacional de boxeo en Chetumal. México vs Argentina.",
-    "fechaCorta": "28 DE NOVIEMBRE",
-    "etiqueta": "CHETUMAL",
-    "titulo": "GALA INTERNACIONAL DE BOXEO",
-    "subtitulo": "DIANA “LA BONITA” FERNÁNDEZ VS AIXA ADEMA",
-    "imagen": "images/cartelera/poster-chetumal-28-noviembre.png",
-    "promo": "videos/promos/promo chetumal-28-noviembre.mp4",
-    "listaTitulo": "También en la cartelera",
-    "combates": [
-      {
-        "titulo": "Bryan “El Destructor” Mercado",
-        "descripcion": "Rival por designar."
-      },
-      {
-        "titulo": "David “El General” Cuéllar vs Arturo “Bam Bam” Hernández",
-        "descripcion": "Duelo entre mexicanos."
-      },
-      {
-        "titulo": "Juan Anacona vs Rihuano Yekola",
-        "descripcion": "Combate internacional entre Colombia y Nigeria."
-      }
-    ],
-    "sede": "Parque Quintana Roo · Chetumal, Quintana Roo",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "hora": "19:00 h · Hora de Chetumal",
-    "transmision": "Box Televisa · Canal 5 · TUDN · ViX",
-    "inicio": "2026-11-28T19:00:00-05:00",
-    "ciudad": "CHETUMAL",
-    "categoria": "",
-    "lema": "MÉXICO VS ARGENTINA",
-    "pelea": "DIANA “LA BONITA” FERNÁNDEZ <span>VS</span> AIXA ADEMA",
-    "coestelarEncabezado": "TAMBIÉN EN LA CARTELERA",
-    "coestelar": "Bryan “El Destructor” Mercado (rival por designar)<br>David “El General” Cuéllar vs Arturo “Bam Bam” Hernández<br>Juan Anacona vs Rihuano Yekola",
-    "fin": "",
-    "horarioConfirmado": true
-  },
-  "cartelera": {
-    "encabezado": "Próxima cartelera",
     "fechaCorta": "5 DE DICIEMBRE",
     "etiqueta": "PUEBLA",
     "titulo": "LA BATALLA",
     "subtitulo": "MARIANA “BARBY” JUÁREZ VS GABRIELA “BONITA” SÁNCHEZ SAAVEDRA",
     "imagen": "images/cartelera/poster-puebla-5-diciembre.jpeg",
-    "promo": "videos/promos/promo-puebla-5-diciembre.mp4",
+    "promo": "videos/promos/promo-puebla-5-diciembre-v2.mp4",
     "sede": "Estadio Hermanos Serdán · Puebla",
     "fecha": "Sábado 5 de diciembre de 2026",
-    "hora": "POR CONFIRMAR",
+    "hora": "19:00 h · Hora de Puebla",
     "transmision": "Box Televisa · Sábados de Box · Canal 5",
     "descripcion": "La Batalla en Puebla, en el marco de la gran final de México Tierra de Victorias.",
     "listaTitulo": "También en la cartelera",
@@ -64,6 +26,40 @@
       },
       {
         "titulo": "Ricardo Salgado vs Abraham Lezama Amaya",
+        "descripcion": ""
+      }
+    ],
+    "ciudad": "PUEBLA",
+    "categoria": "",
+    "lema": "",
+    "pelea": "MARIANA “BARBY” JUÁREZ <span>VS</span> GABRIELA “BONITA” SÁNCHEZ SAAVEDRA",
+    "coestelarEncabezado": "TAMBIÉN EN LA CARTELERA",
+    "coestelar": "Emmanuel “Tigre” Arellano vs Joseph “Pulguín” Morales<br>Ricardo Salgado vs Abraham Lezama Amaya",
+    "inicio": "2026-12-05T19:00:00-06:00",
+    "fin": "",
+    "horarioConfirmado": true
+  },
+  "cartelera": {
+    "encabezado": "Próxima cartelera",
+    "fechaCorta": "12 DE DICIEMBRE",
+    "etiqueta": "CIUDAD JUÁREZ",
+    "titulo": "GUERRA ENTRE MEXICANOS",
+    "subtitulo": "4 CLASIFICADOS MUNDIALES FRENTE A FRENTE",
+    "imagen": "images/cartelera/poster-juarez-12-diciembre.png",
+    "promo": "videos/promos/promo-juarez-12-diciembre.mp4",
+    "sede": "Gimnasio Municipal Josué Neri Santos · Ciudad Juárez",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "hora": "19:00 h · Hora de Ciudad Juárez",
+    "transmision": "Box Televisa · Canal 5 · TUDN · ViX",
+    "descripcion": "",
+    "listaTitulo": "Combates anunciados",
+    "combates": [
+      {
+        "titulo": "Javid “Gallo Giro” Ramírez vs Ramón “Donas” Montes",
+        "descripcion": ""
+      },
+      {
+        "titulo": "Miguel “Fantástico” Esparza vs Yamil Luna",
         "descripcion": ""
       }
     ]
