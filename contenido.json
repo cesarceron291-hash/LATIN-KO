@@ -71,36 +71,36 @@
     "fecha": "LATIN KO TV · PELEAS RECIENTES",
     "combates": [
       {
-        "youtubeId": "1MwHJLsmPb8",
-        "titulo": "ALEJANDRO COTA VS CHRISTOPHER BAD BUNNY GUTIERREZ",
+        "youtubeId": "EhRPZfeYj70",
+        "titulo": "David “General” Cuéllar vs Arturo “Bam Bam” Hernández",
         "etiqueta": "Pelea completa",
         "ciudad": "Latin KO TV",
         "detalle": "Latin KO Promotions",
-        "imagen": "images/peleas/cota-badbunny.png"
+        "imagen": "images/peleas/david-cuellar-vs-arturo-hernandez.webp"
       },
       {
-        "youtubeId": "Vt_6EdeffjU",
-        "titulo": "PEDRO PEÑUÑURI VS MARCO COTA",
+        "youtubeId": "bUzaR0wp2g8",
+        "titulo": "Diana “La Bonita” Fernández vs Aixa “La Vaca Mala” Adema",
         "etiqueta": "Pelea completa",
         "ciudad": "Latin KO TV",
         "detalle": "Latin KO Promotions",
-        "imagen": "images/peleas/penunuri-vs-cota.png"
+        "imagen": "images/peleas/diana-fernandez-vs-aixa-adema.webp"
       },
       {
-        "youtubeId": "qUduG1_EwvY",
-        "titulo": "Celex Castro <span class=\"nick\">vs</span> Aarón Alameda",
+        "youtubeId": "PG-fMaHJUOs",
+        "titulo": "Juan Anacona vs Ridwan Oyekola",
         "etiqueta": "Pelea completa",
         "ciudad": "Latin KO TV",
         "detalle": "Latin KO Promotions",
-        "imagen": "images/peleas/celex-castro-vs-aaron-alameda.png"
+        "imagen": "images/peleas/juan-anacona-vs-ridwan-oyekola.webp"
       },
       {
-        "youtubeId": "mwKZFVGQhVc",
-        "titulo": "Cecilia “La Bomba” Rodríguez <span class=\"nick\">vs</span> Asley “Chiquita” González",
+        "youtubeId": "ZpdzwdSU43g",
+        "titulo": "Bryan “Destructor” Mercado vs Jorge “Pastelero” Martínez",
         "etiqueta": "Pelea completa",
         "ciudad": "Latin KO TV",
         "detalle": "Latin KO Promotions",
-        "imagen": "images/peleas/cecilia-rodriguez-vs-asley-gonzalez.png"
+        "imagen": "images/peleas/bryan-mercado-vs-jorge-martinez.webp"
       }
     ]
   },
