@@ -7,40 +7,6 @@
   },
   "proxima": {
     "encabezado": "PRÓXIMA TRANSMISIÓN",
-    "fechaCorta": "5 DE DICIEMBRE",
-    "etiqueta": "PUEBLA",
-    "titulo": "LA BATALLA",
-    "subtitulo": "MARIANA “BARBY” JUÁREZ VS GABRIELA “BONITA” SÁNCHEZ SAAVEDRA",
-    "imagen": "images/cartelera/poster-puebla-5-diciembre.jpeg",
-    "promo": "videos/promos/promo-puebla-5-diciembre-v4.mp4",
-    "sede": "Estadio Hermanos Serdán · Puebla",
-    "fecha": "Sábado 5 de diciembre de 2026",
-    "hora": "19:00 h · Hora de Puebla",
-    "transmision": "Box Televisa · Sábados de Box · Canal 5",
-    "descripcion": "La Batalla en Puebla, en el marco de la gran final de México Tierra de Victorias.",
-    "listaTitulo": "También en la cartelera",
-    "combates": [
-      {
-        "titulo": "Emmanuel “Tigre” Arellano vs Joseph “Pulguín” Morales",
-        "descripcion": "Por el título FECARBOX WBC de peso pluma (126 libras). Arellano, campeón nacional pluma, llega con 9 victorias, 5 por nocaut."
-      },
-      {
-        "titulo": "Ricardo Salgado vs Abraham Lezama Amaya",
-        "descripcion": ""
-      }
-    ],
-    "ciudad": "PUEBLA",
-    "categoria": "",
-    "lema": "",
-    "pelea": "MARIANA “BARBY” JUÁREZ <span>VS</span> GABRIELA “BONITA” SÁNCHEZ SAAVEDRA",
-    "coestelarEncabezado": "TAMBIÉN EN LA CARTELERA",
-    "coestelar": "Emmanuel “Tigre” Arellano vs Joseph “Pulguín” Morales<br>Ricardo Salgado vs Abraham Lezama Amaya",
-    "inicio": "2026-12-05T19:00:00-06:00",
-    "fin": "",
-    "horarioConfirmado": true
-  },
-  "cartelera": {
-    "encabezado": "Próxima cartelera",
     "fechaCorta": "12 DE DICIEMBRE",
     "etiqueta": "CIUDAD JUÁREZ",
     "titulo": "GUERRA ENTRE MEXICANOS",
@@ -62,7 +28,32 @@
         "titulo": "Miguel “Fantástico” Esparza vs Yamil Luna",
         "descripcion": ""
       }
-    ]
+    ],
+    "ciudad": "CIUDAD JUÁREZ",
+    "categoria": "",
+    "lema": "",
+    "pelea": "",
+    "coestelarEncabezado": "COMBATES ANUNCIADOS",
+    "coestelar": "Javid “Gallo Giro” Ramírez vs Ramón “Donas” Montes<br>Miguel “Fantástico” Esparza vs Yamil Luna",
+    "inicio": "2026-12-12T19:00:00-07:00",
+    "fin": "",
+    "horarioConfirmado": true
+  },
+  "cartelera": {
+    "encabezado": "Próxima cartelera",
+    "fechaCorta": "",
+    "etiqueta": "",
+    "titulo": "",
+    "subtitulo": "",
+    "imagen": "",
+    "promo": "",
+    "sede": "",
+    "fecha": "",
+    "hora": "",
+    "transmision": "",
+    "descripcion": "",
+    "listaTitulo": "",
+    "combates": []
   },
   "ultimasPeleas": {
     "encabezado": "Revive la acción",
