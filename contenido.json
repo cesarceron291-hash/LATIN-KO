@@ -96,22 +96,34 @@
       {
         "titulo": "MARIANA \"BARBY\" JUAREZ VS GABY \"LA BONITA\" SANCHEZ",
         "youtubeId": "6hVluVsaXjY",
-        "imagen": "images/peleas/1barby.jpeg"
+        "imagen": "images/peleas/1barby.jpeg",
+        "etiqueta": "Pelea completa",
+        "ciudad": "Latin KO TV",
+        "detalle": "Latin KO Promotions"
       },
       {
         "titulo": "JESUS LEZAMA VS RICARDO \"PICHI\" SALGADO",
         "youtubeId": "9xHrqLVcieU",
-        "imagen": "images/peleas/2lezama.jpeg"
+        "imagen": "images/peleas/2lezama.jpeg",
+        "etiqueta": "Pelea completa",
+        "ciudad": "Latin KO TV",
+        "detalle": "Latin KO Promotions"
       },
       {
         "titulo": "AARON DE LA CRUZ VS DONOVAN DOMENECH",
         "youtubeId": "1F_n68IP7Bs",
-        "imagen": "images/peleas/3aaron.jpeg"
+        "imagen": "images/peleas/3aaron.jpeg",
+        "etiqueta": "Pelea completa",
+        "ciudad": "Latin KO TV",
+        "detalle": "Latin KO Promotions"
       },
       {
         "titulo": "CHRISTOPHER \"POLLO\" LOPEZ VS JORGE \"CHAPU\" VALENCIA",
         "youtubeId": "zae67oqNXRs",
-        "imagen": "images/peleas/4pollo.jpeg"
+        "imagen": "images/peleas/4pollo.jpeg",
+        "etiqueta": "Pelea completa",
+        "ciudad": "Latin KO TV",
+        "detalle": "Latin KO Promotions"
       }
     ]
   },
