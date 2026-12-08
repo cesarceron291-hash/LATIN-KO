@@ -62,38 +62,6 @@
     "fecha": "LATIN KO TV · PELEAS RECIENTES",
     "combates": [
       {
-        "youtubeId": "EhRPZfeYj70",
-        "titulo": "David “General” Cuéllar vs Arturo “Bam Bam” Hernández",
-        "etiqueta": "Pelea completa",
-        "ciudad": "Latin KO TV",
-        "detalle": "Latin KO Promotions",
-        "imagen": "images/peleas/david-cuellar-vs-arturo-hernandez.webp"
-      },
-      {
-        "youtubeId": "bUzaR0wp2g8",
-        "titulo": "Diana “La Bonita” Fernández vs Aixa “La Vaca Mala” Adema",
-        "etiqueta": "Pelea completa",
-        "ciudad": "Latin KO TV",
-        "detalle": "Latin KO Promotions",
-        "imagen": "images/peleas/diana-fernandez-vs-aixa-adema.webp"
-      },
-      {
-        "youtubeId": "PG-fMaHJUOs",
-        "titulo": "Juan Anacona vs Ridwan Oyekola",
-        "etiqueta": "Pelea completa",
-        "ciudad": "Latin KO TV",
-        "detalle": "Latin KO Promotions",
-        "imagen": "images/peleas/juan-anacona-vs-ridwan-oyekola.webp"
-      },
-      {
-        "youtubeId": "ZpdzwdSU43g",
-        "titulo": "Bryan “Destructor” Mercado vs Jorge “Pastelero” Martínez",
-        "etiqueta": "Pelea completa",
-        "ciudad": "Latin KO TV",
-        "detalle": "Latin KO Promotions",
-        "imagen": "images/peleas/bryan-mercado-vs-jorge-martinez.webp"
-      },
-      {
         "titulo": "MARIANA \"BARBY\" JUAREZ VS GABY \"LA BONITA\" SANCHEZ",
         "youtubeId": "6hVluVsaXjY",
         "imagen": "images/peleas/1barby.jpeg",
@@ -124,6 +92,38 @@
         "etiqueta": "Pelea completa",
         "ciudad": "Latin KO TV",
         "detalle": "Latin KO Promotions"
+      },
+      {
+        "youtubeId": "EhRPZfeYj70",
+        "titulo": "David “General” Cuéllar vs Arturo “Bam Bam” Hernández",
+        "etiqueta": "Pelea completa",
+        "ciudad": "Latin KO TV",
+        "detalle": "Latin KO Promotions",
+        "imagen": "images/peleas/david-cuellar-vs-arturo-hernandez.webp"
+      },
+      {
+        "youtubeId": "bUzaR0wp2g8",
+        "titulo": "Diana “La Bonita” Fernández vs Aixa “La Vaca Mala” Adema",
+        "etiqueta": "Pelea completa",
+        "ciudad": "Latin KO TV",
+        "detalle": "Latin KO Promotions",
+        "imagen": "images/peleas/diana-fernandez-vs-aixa-adema.webp"
+      },
+      {
+        "youtubeId": "PG-fMaHJUOs",
+        "titulo": "Juan Anacona vs Ridwan Oyekola",
+        "etiqueta": "Pelea completa",
+        "ciudad": "Latin KO TV",
+        "detalle": "Latin KO Promotions",
+        "imagen": "images/peleas/juan-anacona-vs-ridwan-oyekola.webp"
+      },
+      {
+        "youtubeId": "ZpdzwdSU43g",
+        "titulo": "Bryan “Destructor” Mercado vs Jorge “Pastelero” Martínez",
+        "etiqueta": "Pelea completa",
+        "ciudad": "Latin KO TV",
+        "detalle": "Latin KO Promotions",
+        "imagen": "images/peleas/bryan-mercado-vs-jorge-martinez.webp"
       }
     ]
   },
