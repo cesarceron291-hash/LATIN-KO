@@ -1,41 +1,32 @@
 {
   "version": 1,
   "enVivo": {
-    "activo": true,
+    "activo": false,
     "canalKick": "latinkopromotions",
     "titulo": "Latin KO TV · En vivo"
   },
   "proxima": {
     "encabezado": "PRÓXIMA TRANSMISIÓN",
-    "fechaCorta": "12 DE DICIEMBRE",
-    "etiqueta": "CIUDAD JUÁREZ",
-    "titulo": "GUERRA ENTRE MEXICANOS",
-    "subtitulo": "4 CLASIFICADOS MUNDIALES FRENTE A FRENTE",
-    "imagen": "images/cartelera/poster-juarez-12-diciembre1.png",
-    "promo": "videos/promos/promo-juarez-12-diciembre-v2.mp4",
-    "sede": "Gimnasio Municipal Josué Neri Santos · Ciudad Juárez",
-    "fecha": "Sábado 12 de diciembre de 2026",
-    "hora": "19:00 h · Hora de Ciudad Juárez",
-    "transmision": "Box Televisa · Canal 5 · TUDN · ViX",
+    "fechaCorta": "",
+    "etiqueta": "",
+    "titulo": "Nos vemos en 2027",
+    "subtitulo": "Feliz Navidad y próspero Año Nuevo. Nos vemos en 2027.",
+    "imagen": "images/cartelera/navidad.jpeg",
+    "promo": "",
+    "sede": "",
+    "fecha": "",
+    "hora": "",
+    "transmision": "",
     "descripcion": "",
-    "listaTitulo": "Combates anunciados",
-    "combates": [
-      {
-        "titulo": "Javid “Gallo Giro” Ramírez vs Ramón “Donas” Montes",
-        "descripcion": ""
-      },
-      {
-        "titulo": "Miguel “Fantástico” Esparza vs Yamil Luna",
-        "descripcion": ""
-      }
-    ],
-    "ciudad": "CIUDAD JUÁREZ",
+    "listaTitulo": "",
+    "combates": [],
+    "ciudad": "",
     "categoria": "",
     "lema": "",
     "pelea": "",
-    "coestelarEncabezado": "COMBATES ANUNCIADOS",
-    "coestelar": "Javid “Gallo Giro” Ramírez vs Ramón “Donas” Montes<br>Miguel “Fantástico” Esparza vs Yamil Luna",
-    "inicio": "2026-12-12T19:00:00-07:00",
+    "coestelarEncabezado": "",
+    "coestelar": "",
+    "inicio": "2026-12-25T00:00:00-06:00",
     "fin": "",
     "horarioConfirmado": true
   },
