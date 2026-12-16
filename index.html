@@ -1595,7 +1595,7 @@ style="margin:20px auto;padding:14px 28px;border:1px solid #d6ad55;border-radius
   }
   // Seed signatures and IDs from the bundled content, avoiding unnecessary iframe loads.
   for (const el of document.querySelectorAll('[data-lista]')) {
-    if (el.dataset.lista !== 'cartelera.combates') {
+    if (el.dataset.lista !== 'cartelera.combates' && el.dataset.lista !== 'ultimasPeleas.combates') {
       listSignatures.set(el, JSON.stringify(get(initial, el.dataset.lista)));
     }
   }
